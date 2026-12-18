@@ -1,0 +1,12 @@
+﻿<Window x:Class="RecipesClient.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="המתכונים שלי" Height="300" Width="400"
+        FlowDirection="RightToLeft">
+    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+        <Button Content="הוספה" Width="150" Height="35" Margin="0,0,0,10"
+                Click="AddButton_Click" />
+        <Button Content="תצוגת רשימה" Width="150" Height="35"
+                Click="ListButton_Click" />
+    </StackPanel>
+</Window>

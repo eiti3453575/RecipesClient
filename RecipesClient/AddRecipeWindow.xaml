@@ -1,0 +1,26 @@
+﻿<Window x:Class="RecipesClient.AddRecipeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="הוספת מתכון" Height="450" Width="400"
+        FlowDirection="RightToLeft">
+    <StackPanel Margin="20">
+        <TextBlock Text="שם המתכון:" />
+        <TextBox x:Name="NameBox" Margin="0,0,0,10" />
+
+        <TextBlock Text="הוראות הכנה:" />
+        <TextBox x:Name="InstructionsBox" Height="80" AcceptsReturn="True"
+                 TextWrapping="Wrap" Margin="0,0,0,10" />
+
+        <TextBlock Text="זמן הכנה בדקות:" />
+        <TextBox x:Name="TimeBox" Margin="0,0,0,10" />
+
+        <TextBlock Text="קטגוריה:" />
+        <ComboBox x:Name="CategoryBox" DisplayMemberPath="Name"
+                  SelectedValuePath="Id" Margin="0,0,0,10" />
+
+        <TextBlock Text="הערות:" />
+        <TextBox x:Name="NotesBox" Margin="0,0,0,20" />
+
+        <Button Content="שמור" Click="SaveButton_Click" Height="30" />
+    </StackPanel>
+</Window>

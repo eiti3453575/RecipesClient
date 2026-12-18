@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RecipesClient/RecipesClient.csproj" />
+  <Project Path="RecipesEntities/RecipesEntities.csproj" />
+</Solution>

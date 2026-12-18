@@ -1,0 +1,18 @@
+﻿<Window x:Class="RecipesClient.RecipesListWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="רשימת מתכונים" Height="400" Width="700"
+        FlowDirection="RightToLeft">
+    <Grid Margin="10">
+        <DataGrid x:Name="RecipesGrid" AutoGenerateColumns="False" IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="מספר" Binding="{Binding Id}" />
+                <DataGridTextColumn Header="שם" Binding="{Binding Name}" />
+                <DataGridTextColumn Header="הוראות" Binding="{Binding Instructions}" />
+                <DataGridTextColumn Header="דקות" Binding="{Binding PrepTimeMinutes}" />
+                <DataGridTextColumn Header="קטגוריה" Binding="{Binding Category.Name}" />
+                <DataGridTextColumn Header="הערות" Binding="{Binding Notes}" />
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>
